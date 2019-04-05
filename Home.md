@@ -20,7 +20,7 @@ Le logiciel est implémenté au moyen d'une machine virtuel de serveur LAMP sur 
 - Impossibilité de joindre le serveur depuis l'extérieur
 - Le serveur nous dirigeait pas dans le bon répertoire
 ### Résolutions des problèmes
-Il nous était impossible de nous connecter depuis l'extérieur car le firewall bloquait toutes les connexion entrante et sortante. Il nous donc fallu rajouter des règles sur le firewall du serveur pour le port 80 et 443.
+Il nous était impossible de nous connecter depuis l'extérieur car le firewall bloquait toutes les connexion entrante et sortante. Il nous a donc fallu rajouter des règles sur le firewall du serveur pour le port 80 et 443.
 
 Pour la résolution du répertoire par défaut, il nous a fallu modifier le fichier apache.conf dans /etc/apache2 et rajouter ces lignes: `<Directory /var/www/>
         Options Indexes FollowSymLinks
